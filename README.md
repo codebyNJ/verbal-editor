@@ -145,3 +145,7 @@ npm run site       # the static site (landing + docs), into site-dist/
 npm run e2e        # Playwright: Chromium, Firefox, WebKit and two touch phones, against the site
 cd bench && npm ci && npm run bench   # re-measure the editors (after npm run build)
 ```
+
+## Write-up
+
+[I Built a Notion-Style Block Editor in 35.7 KB With Zero Dependencies](https://medium.com/@nijeesh10th/i-built-a-notion-style-block-editor-in-35-7-kb-with-zero-dependencies-dbca9fd7310d): how the bundle stays that small.
